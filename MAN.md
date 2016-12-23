@@ -13,8 +13,9 @@ dd/mm/yyyy> -------------------------------------------------------------------
 					Log directly into GROUP MODE of the GRID specified.
 	
 	new - Trigger the new User login protocol
-	
-<code>PERSONAL MODE<br> 
+<\code>
+<code>	
+PERSONAL MODE<br> 
 dd/mm/yyyy - currentUser> ----------------------------------------------------
 
 	show [EVENT][DAY][MONTH][YEAR] - display the calendar specified. If no 
@@ -57,8 +58,9 @@ dd/mm/yyyy - currentUser> ----------------------------------------------------
 		group - directly access the group protocol creation.
 		
 		event - directly access the event protocol creation. 
-
-<code>GROUP MODE<br> 
+</code>
+<code>
+GROUP MODE<br> 
 dd/mm/yyyy - currentUser - workingGroup> --------------------------------------
 
 	show - see show in PERSONAL MODE, it does the same except it display only the
@@ -71,8 +73,9 @@ dd/mm/yyyy - currentUser - workingGroup> --------------------------------------
 	sadmin - access the SADMIN MODE for the current Group if user have 
 	permission.
 	
-	
-<code>ADMIN MODE<br>
+</code>
+<code>
+ADMIN MODE<br>
 dd/mm/yyyy - currentUser - workingGroup$ --------------------------------------
 
 	add [EVENT],[PERSON] - add something to the current group
@@ -91,8 +94,9 @@ dd/mm/yyyy - currentUser - workingGroup$ --------------------------------------
                 
                 member [USERNAME] - delete a member of the group.
 
-			
-<code>SADMIN MODE<br>
+</code>
+<code>			
+SADMIN MODE<br>
 dd/mm/yyyy - currentUser - workingGroup# --------------------------------------
 
 	add - see the ADMIN MODE.
