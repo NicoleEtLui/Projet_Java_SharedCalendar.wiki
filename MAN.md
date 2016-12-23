@@ -13,8 +13,7 @@ dd/mm/yyyy> -------------------------------------------------------------------
 					Log directly into GROUP MODE of the GRID specified.
 	
 	new - Trigger the new User login protocol
-</code>
-<code>	
+	
 PERSONAL MODE<br> 
 dd/mm/yyyy - currentUser> ----------------------------------------------------
 
@@ -58,8 +57,6 @@ dd/mm/yyyy - currentUser> ----------------------------------------------------
 		group - directly access the group protocol creation.
 		
 		event - directly access the event protocol creation. 
-</code>
-<code>
 GROUP MODE<br> 
 dd/mm/yyyy - currentUser - workingGroup> --------------------------------------
 
@@ -72,9 +69,7 @@ dd/mm/yyyy - currentUser - workingGroup> --------------------------------------
 	
 	sadmin - access the SADMIN MODE for the current Group if user have 
 	permission.
-	
-</code>
-<code>
+
 ADMIN MODE<br>
 dd/mm/yyyy - currentUser - workingGroup$ --------------------------------------
 
@@ -93,9 +88,7 @@ dd/mm/yyyy - currentUser - workingGroup$ --------------------------------------
 		event [EVENT] - delete the specified event of the group.
                 
                 member [USERNAME] - delete a member of the group.
-
-</code>
-<code>			
+		
 SADMIN MODE<br>
 dd/mm/yyyy - currentUser - workingGroup# --------------------------------------
 
@@ -112,5 +105,4 @@ dd/mm/yyyy - currentUser - workingGroup# --------------------------------------
                 group - delete the entire group. 
 
 	permission [PERSON][PERMISSION] - set the permission of a member.
-
 </code>
