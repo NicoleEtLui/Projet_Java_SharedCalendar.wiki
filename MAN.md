@@ -1,7 +1,7 @@
 This describe all the command needed to use the CLI, and the prompt that identify the mode you are in. It's also the result if you type "help" in command line.
 <br><br>
 <code>
-<code>LOGIN MODE<br> 
+LOGIN MODE<br> 
 dd/mm/yyyy> -------------------------------------------------------------------
 
 	login [USERNAME][GRID] - Trigger the login protocol
@@ -15,7 +15,7 @@ dd/mm/yyyy> -------------------------------------------------------------------
 	new - Trigger the new User login protocol
 	
 <code>PERSONAL MODE<br> 
-dd/mm/yyyy - currentUser> -----------------------------------------------------
+dd/mm/yyyy - currentUser> ----------------------------------------------------
 
 	show [EVENT][DAY][MONTH][YEAR] - display the calendar specified. If no 
 		arguments, show all events of the current day.
