@@ -13,7 +13,7 @@ dd/mm/yyyy> -------------------------------------------------------------------
 					Log directly into GROUP MODE of the GRID specified.
 	
 	new - Trigger the new User login protocol
-<\code>
+</code>
 <code>	
 PERSONAL MODE<br> 
 dd/mm/yyyy - currentUser> ----------------------------------------------------
