@@ -1,6 +1,7 @@
 This describe all the command needed to use the CLI, and the prompt that identify the mode you are in. It's also the result if you type "help" in command line.
+<br><br>
 <code>
-LOGIN MODE 
+<code>LOGIN MODE<br> 
 dd/mm/yyyy> -------------------------------------------------------------------
 
 	login [USERNAME][GRID] - Trigger the login protocol
@@ -13,7 +14,7 @@ dd/mm/yyyy> -------------------------------------------------------------------
 	
 	new - Trigger the new User login protocol
 	
-PERSONAL MODE 
+<code>PERSONAL MODE<br> 
 dd/mm/yyyy - currentUser> -----------------------------------------------------
 
 	show [EVENT][DAY][MONTH][YEAR] - display the calendar specified. If no 
@@ -57,7 +58,7 @@ dd/mm/yyyy - currentUser> -----------------------------------------------------
 		
 		event - directly access the event protocol creation. 
 
-GROUP MODE 
+<code>GROUP MODE<br> 
 dd/mm/yyyy - currentUser - workingGroup> --------------------------------------
 
 	show - see show in PERSONAL MODE, it does the same except it display only the
@@ -71,7 +72,7 @@ dd/mm/yyyy - currentUser - workingGroup> --------------------------------------
 	permission.
 	
 	
-ADMIN MODE 
+<code>ADMIN MODE<br>
 dd/mm/yyyy - currentUser - workingGroup$ --------------------------------------
 
 	add [EVENT],[PERSON] - add something to the current group
@@ -91,7 +92,7 @@ dd/mm/yyyy - currentUser - workingGroup$ --------------------------------------
                 member [USERNAME] - delete a member of the group.
 
 			
-SADMIN MODE 
+<code>SADMIN MODE<br>
 dd/mm/yyyy - currentUser - workingGroup# --------------------------------------
 
 	add - see the ADMIN MODE.
